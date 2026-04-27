@@ -347,7 +347,7 @@ See [docs/architecture/system-design.md](docs/architecture/system-design.md) for
 
 ### Backend Configuration
 ```
-PORT - Server port (default: 5000)
+PORT - Server port (default:)
 NODE_ENV - Environment (development/production)
 MONGODB_URI - MongoDB connection string
 JWT_SECRET - JWT signing key
