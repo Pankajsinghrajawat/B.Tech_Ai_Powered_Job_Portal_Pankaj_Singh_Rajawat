@@ -1,0 +1,114 @@
+# ============================================================
+# DEPENDENCIES
+# ============================================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+
+# ============================================================
+# ENVIRONMENT & SECRETS  ← Never commit these!
+# ============================================================
+.env
+.env.*
+!.env.example
+
+
+# ============================================================
+# BUILD OUTPUTS
+# ============================================================
+dist/
+build/
+out/
+.output/
+frontend/dist/
+
+
+# ============================================================
+# LOGS
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+backend/logs/
+
+
+# ============================================================
+# TEST COVERAGE
+# ============================================================
+coverage/
+.nyc_output/
+*.lcov
+
+
+# ============================================================
+# UPLOADED FILES (user data — never goes to git)
+# ============================================================
+backend/uploads/resumes/*
+backend/uploads/job-descriptions/*
+backend/uploads/temp/*
+# Keep directory structure
+!backend/uploads/resumes/.gitkeep
+!backend/uploads/job-descriptions/.gitkeep
+!backend/uploads/temp/.gitkeep
+
+
+# ============================================================
+# DOCUMENTS & INTERNAL REPORTS  ← Hide from GitHub
+# ============================================================
+BEFORE_AFTER_COMPARISON.md
+DELIVERY_SUMMARY.md
+DEPLOYMENT_CHECKLIST.md
+DEVELOPER_REFERENCE.md
+IMPLEMENTATION_SUMMARY.md
+PROJECT_COMPLETION_REPORT.md
+RESUME_ANALYZER_UPGRADE.md
+START_HERE.md
+TEST-REPORT.md
+TESTING.md
+UI_VISUAL_GUIDE.md
+
+
+# ============================================================
+# OS & EDITOR FILES
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ============================================================
+# RUNTIME & CACHE
+# ============================================================
+.cache/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+# ============================================================
+# DOCKER
+# ============================================================
+# Uncomment below if you don't want to commit docker volumes
+# docker-volumes/
+
+# ============================================================
+# MISC
+# ============================================================
+*.pem
+*.p12
+*.key
+*.cert
+.vercel
+.netlify
